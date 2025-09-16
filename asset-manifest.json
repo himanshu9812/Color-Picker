@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Color-Picker/static/css/main.5496aba1.css",
+    "main.js": "/Color-Picker/static/js/main.bfc14d5a.js",
+    "static/js/453.651e2d52.chunk.js": "/Color-Picker/static/js/453.651e2d52.chunk.js",
+    "index.html": "/Color-Picker/index.html",
+    "main.5496aba1.css.map": "/Color-Picker/static/css/main.5496aba1.css.map",
+    "main.bfc14d5a.js.map": "/Color-Picker/static/js/main.bfc14d5a.js.map",
+    "453.651e2d52.chunk.js.map": "/Color-Picker/static/js/453.651e2d52.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5496aba1.css",
+    "static/js/main.bfc14d5a.js"
+  ]
+}
